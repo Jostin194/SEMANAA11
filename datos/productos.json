@@ -1,0 +1,10 @@
+[
+    {
+        "codigo": "111",
+        "nombre": "pescado",
+        "categoria": "marizco",
+        "precio": 5.0,
+        "disponible": true,
+        "stock": 0
+    }
+]
